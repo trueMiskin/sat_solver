@@ -1,0 +1,10 @@
+params,#decisions,#propagations,#learned clauses,#deleted clauses,time (ms)
+--seq --no-restart,855718,23450960,11199,8250,25894
+--seq --geometric,1728578,46699753,17338,14400,60197
+--seq --luby,11437178,317822939,29706,24700,491430
+--jw --no-restart,8489,291631,896,0,216
+--jw --geometric,13329,463149,1589,0,367
+--jw --luby,38596,1305418,2811,1367,1114
+--vsids --no-restart,12220,397330,2173,1461,318
+--vsids --geometric,14475,477016,2710,1467,391
+--vsids --luby,40068,1299415,8264,5637,1214
